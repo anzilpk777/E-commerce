@@ -1,0 +1,986 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-family: "Lato";
+}
+
+/*  ------ Navbar start ------ */
+
+.header-container {
+    padding: 30px;
+    padding-bottom: 0;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.left-nav {
+    width: 62px;
+    height: 48.36px;
+}
+
+.left-nav .main-heading {
+    font-family: "arial";
+    font-weight: 500;
+    font-size: 30px;
+    letter-spacing: -3px;
+    color: #8B3030;
+}
+
+.left-nav .second-heading {
+    font-family: "arial";
+    font-weight: 500;
+    font-size: 5.95px;
+    position: absolute;
+    top: 59px;
+    left: 32px;
+    letter-spacing: 2px;
+}
+
+.right-nav {
+    display: flex;
+    height: 30px;
+    margin-top: 11px;
+
+
+}
+
+.icons {
+    display: flex;
+}
+
+.icons .icon {
+    margin: 0px 25px;
+    cursor: pointer;
+}
+
+.search-box {
+    width: 30px;
+    height: 29px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    padding: 7px 8px;
+    background-color: #e4e4e4;
+    margin-bottom: 5px;
+    display: flex;
+    margin: -3px 15px;
+    transition: 0.5s ease;
+    cursor: pointer;
+
+}
+
+.input-group {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+
+}
+
+.search-box.open {
+    width: 250px;
+
+}
+
+.search-icon {
+    cursor: pointer;
+    width: 22px;
+    height: 13px;
+}
+
+.close-icon {
+    width: 10px;
+    height: 10px;
+    margin: 2px 3px;
+    cursor: pointer;
+}
+
+.hamburger-menu {
+    width: 21px;
+    height: 16px;
+    justify-content: space-between;
+    flex-direction: column;
+    display: none;
+    cursor: pointer;
+
+}
+
+.hamburger-menu .line {
+    display: block;
+    height: 3px;
+    background-color: black;
+    transition: 0.5s ease;
+}
+
+.hamburger-menu.active .line-1 {
+    transform: translateY(8px) rotate(42deg);
+}
+
+.hamburger-menu.active .line-2 {
+    opacity: 0;
+}
+
+.hamburger-menu.active .line-3 {
+    transform: translateY(-6px) rotate(-42deg);
+}
+
+.mobile-menu {
+    display: flex;
+}
+
+.icons .items {
+    display: none;
+}
+
+/* ------ Navbar end ------ */
+
+
+
+
+/* ------ Banner start ------*/
+
+.banner-container {
+    padding: 0px 30px;
+}
+
+.banner-headings {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+
+}
+
+.drop-down {
+    margin: 10px 0px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-family: "Lato";
+    letter-spacing: 0.5px;
+
+}
+
+.banner-titles {
+    background-color: white;
+
+
+}
+
+.banner {
+    padding-top: 30px;
+    width: 100%;
+
+}
+
+.banner-img {
+    width: 100%;
+}
+
+/* ------ Banner end ------- */
+
+
+
+
+
+/* ------ category start -------- */
+
+.home-container {
+    padding: 10px 30px;
+}
+
+.categories {
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.category-title {
+    font-family: "Lato";
+    font-weight: 300;
+    font-style: normal;
+    font-size: 44px;
+    letter-spacing: 3px;
+}
+
+.select-category {
+    position: relative;
+}
+
+.sorted-category-icon {
+    width: 13px;
+    height: 13px;
+    position: absolute;
+    top: 8px;
+    right: 16px;
+    /* margin: 0px 3px; */
+
+}
+
+
+.sorted-category-text {
+    font-family: "Lato";
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: .5px;
+}
+
+.sorted-category-btn {
+    margin-left: 10px;
+    width: 130px;
+    height: 30px;
+    background-color: #fff;
+    border-radius: 4px;
+    padding: 5px;
+    border: none;
+    border: 1px solid rgb(87 82 82);
+    padding-right: 20px;
+    letter-spacing: 0.5px;
+    font-family: 'Lato';
+    cursor: pointer;
+}
+
+/* ------ category end ------ */
+
+
+
+
+/* ------ products start ------ */
+.products {
+    margin: 25px 5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.cards {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    height: 435px;
+    border: 1px solid rgb(207, 200, 200);
+    border-radius: 5px;
+    padding: 14px;
+    box-shadow: 1px 1px 10px rgb(189, 187, 187);
+    margin: 10px 10px;
+    position: relative;
+
+}
+
+.product-img {
+    width: 220px;
+    height: 200px;
+}
+
+.wishList-icon {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    cursor: pointer;
+    font-size: 20px;
+    /* color: transparent;
+    stroke: black;
+    stroke-width: 30; */
+    /* transition: color 1.4s ease; */
+}
+
+.wishList-icon .active {
+    color: red;
+ 
+
+}
+
+.product-title {
+    margin: 5px 0px;
+    font-family: "Lato";
+    font-weight: 900;
+    font-size: 22px;
+    letter-spacing: 1px;
+
+
+}
+
+
+.product-description {
+    margin: 5px 0px;
+    /* text-transform: capitalize; */
+    font-family: "Lato";
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 1px;
+
+
+}
+
+.product-price {
+    margin: 5px 0px;
+    font-family: "Lato";
+    font-weight: 900;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.rating-star-img {
+    width: 13.43px;
+    height: 13.43px;
+    margin: 0px 3px;
+}
+
+.price-rating {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.add-to-cart-btn {
+    margin: 5px 0px;
+    width: 220px;
+    height: 44px;
+    background-color: #CC4155;
+    color: white;
+    border-radius: 6px;
+    border: none;
+    letter-spacing: 1px;
+    font-family: "Lato";
+    position: relative;
+    cursor: pointer;
+    margin-top: auto;
+
+}
+
+.add-to-cart-icon {
+    position: absolute;
+    top: 11px;
+    left: 48px;
+    width: 17px;
+    height: 17px;
+}
+
+/* ------ products end ------ */
+
+
+
+
+
+
+
+/* ------ Cart start ------ */
+
+.cart-container {
+    width: 535px;
+    height: 787px;
+    border-radius: 20px;
+    background: #F6F6F6;
+    padding: 9px 20px;
+    position: fixed;
+    right: -534px;
+    top: 0;
+    transition: right 0.5s ease;
+    z-index: 3;
+
+
+}
+
+.cart-container.show {
+    right: 0;
+}
+
+.overlay-cart {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .5);
+}
+
+.cart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0px;
+}
+
+.cart-title {
+    font-family: "Lato";
+    font-weight: 900;
+    font-size: 22px;
+    /* line-height: 82px; */
+}
+
+.cart-heading button {
+    border: none;
+    background-color: transparent;
+}
+
+.cart-close-btn {
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+
+
+}
+
+.cart-products {
+    width: 505px;
+    height: 455px;
+    background-color: transparent;
+    overflow: auto;
+    border: 1px solid #c3b9b9;
+    padding: 5px;
+    margin-bottom: 6px;
+    border-radius: 5px;
+
+
+}
+
+.cart-products::-webkit-scrollbar {
+    width: 5px;
+}
+
+.cart-products::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.cart-products::-webkit-scrollbar-thumb {
+    background: #CC4155;
+    border-radius: 3px;
+}
+
+.cart-item {
+    width: 488px;
+    height: 145px;
+    background: #FFFFFF;
+    /* background: red; */
+    border: 1px solid rgb(208, 202, 202);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 9px;
+    margin-bottom: 10px;
+
+}
+
+.cart-products-img {
+    width: 132px;
+    height: 120px;
+    border-radius: 20px;
+}
+
+.cart-products-details {
+    width: 314px;
+    height: 123px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+
+
+}
+
+.cart-items-close {
+    position: absolute;
+    right: 0;
+
+}
+
+.cart-items-close-btn {
+    width: 12px;
+    height: 12px;
+    cursor: pointer;
+}
+
+.products-title-description {
+    width: 264px;
+    height: 60px;
+    background: #FFFFFF;
+
+    font-size: 10px;
+}
+
+.cart-product-title {
+    font-family: "Lato";
+    font-weight: 900;
+    font-size: 17px;
+}
+
+.cart-product-description {
+    font-family: "Lato";
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: .5px;
+}
+
+.products-price-quantity {
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 314px;
+    height: 40px;
+    /* gap: 15px; */
+}
+
+.cart-product-price {
+    font-size: 16px;
+    font-weight: 900;
+    font-family: "Lato";
+    letter-spacing: 1px;
+}
+
+.products-quantity {
+    /* width: 192px; */
+    /* height: 40px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.products-quantity button {
+    border: none;
+}
+
+.cart-product-dec-quantity {
+    width: 35px;
+    height: 38px;
+    background: transparent;
+    margin: 0px 5px;
+
+}
+
+.cart-product-inc-quantity {
+    width: 35px;
+    height: 38px;
+    background: transparent;
+    margin: 0px 5px;
+
+
+}
+
+.cart-product-count {
+    width: 108px;
+    height: 37px;
+    border-radius: 5px;
+    background: #E2E2E2;
+    font-size: 15px;
+
+
+
+}
+
+.cart-promocode {
+    width: 492px;
+    height: 47px;
+    /* margin: 10px; */
+
+}
+
+.promocode-input {
+    width: 330px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background: #E2E2E2;
+    padding: 10px;
+    font-family: "Lato";
+    letter-spacing: .5px;
+    /* margin: 0px 5px; */
+
+}
+
+.promocode-apply-btn {
+    width: 148px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background: #CC4155;
+    color: white;
+    font-family: "Lato";
+    letter-spacing: 1px;
+    margin: 0px 7px;
+
+}
+
+.cart-products-totals {
+    width: 485px;
+    height: 200px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 9px 10px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Lato";
+    font-weight: 500;
+    border: 1px solid #c9c5c5;
+}
+
+.preTotals {
+    padding: 0px 15px;
+}
+
+.preTotal {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-weight: 400;
+
+}
+
+.preTotal .total-text {
+    font-weight: 500;
+    font-weight: "Lato";
+}
+
+.allTotals {
+    padding: 0px 15px;
+}
+
+.totals {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0px;
+}
+
+.check-out-btn {
+    width: 430px;
+    height: 47px;
+    border-radius: 5px;
+    border: none;
+    margin: auto;
+    background: #CC4155;
+    color: white;
+    letter-spacing: 1px;
+    font-family: "Lato";
+    font-weight: 600;
+}
+
+/* ------ Cart end ------ */
+
+
+
+
+/* ------ wishlist start ------ */
+
+.overlay-wishlist{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .5);
+}
+
+.wishlist-container{
+    width: 535px;
+    height: 786px;
+    border-radius: 10px;
+    background: #F6F6F6;
+
+    padding: 9px 20px;
+    position: fixed;
+    top: 0;
+    right: -535px;
+    transition: right 0.5s ease;
+}
+.wishlist-container.open{
+    right: 0;
+} 
+.wishlist-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* margin: 10px 0px; */
+}
+.wishlist-heading button{
+    border: none;
+    background: transparent;
+}
+.wishlist-title{
+    font-family: "Lato";
+    font-weight: 900;
+    font-size: 22px; 
+}
+
+.wishlist-close-btn{
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+}
+
+.wishlist-products{
+    width: 495px;
+    height: 721px;
+    background-color: transparent;
+    overflow: auto;
+    border: 1px solid #c3b9b9;
+    padding: 5px;
+    /* scrollbar-width: none; */
+    /* margin-bottom: 6px; */
+    border-radius: 10px;
+}
+.wishlist-products::-webkit-scrollbar{
+    width: 5px;
+}
+.wishlist-products::-webkit-scrollbar-track{
+    background-color: transparent;
+}
+.wishlist-products::-webkit-scrollbar-thumb{
+    background: #CC4155;
+    border-radius: 5px;
+}
+.wishlist-item-img{
+    width: 132px;
+    height: 120px;
+    border-radius: 20px;
+}
+
+.wishlist-item{
+    width: 479px;
+    height: 145px;
+    background: #FFFFFF;
+
+    border: 1px solid rgb(208, 202, 202);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 9px;
+    margin-bottom: 10px;
+}
+.wishlist-item-details button{
+    border: none;
+    background: transparent;
+}
+
+.wishlist-item-close-btn{
+    position: absolute;
+    right: 0;
+    width: 12px;
+    height: 12px;
+    cursor: pointer;
+}
+.wishlist-item-details{
+    width: 314px;
+    height: 125px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+
+.title-and-description{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 85px;
+    background: #FFFFFF;
+
+
+}
+.wishlist-item-title{
+    font-size: 20px;
+}
+
+.wishlist-item-description{
+    font-size: 13px;
+
+}
+.wishlist-item-price{
+    font-size: 17px;
+}
+
+
+
+
+
+/* ------ wishlist end ------ */
+
+
+
+
+
+/* ------ Footer start ------ */
+
+.footer-container {
+    width: 100%;
+    height: 435px;
+
+}
+
+.main-footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #f3f3f3;
+    height: 400px;
+}
+
+.company-name {
+    position: relative;
+}
+
+.company-name .main-heading {
+    font-family: "arial";
+    font-weight: 500;
+    font-size: 30px;
+    letter-spacing: -3px;
+    color: #8B3030;
+}
+
+.company-name .second-heading {
+    font-family: "arial";
+    font-weight: 500;
+    font-size: 5.95px;
+    position: absolute;
+    top: 28px;
+    left: 4px;
+    letter-spacing: 2px;
+}
+
+.footer-part-1 {
+    display: flex;
+    flex-direction: column;
+    /* background-color: red; */
+    width: 30%;
+    height: 100%;
+    align-items: start;
+    justify-content: center;
+    gap: 50px;
+}
+
+.footer-part-2 {
+    display: flex;
+    flex-direction: column;
+    /* background-color: red; */
+    width: 30%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer-part-3 {
+    display: flex;
+    flex-direction: column;
+    /* background-color: red; */
+    width: 30%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.social-media {
+    display: flex;
+    gap: 10px;
+
+}
+
+.copy-rights-footer {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    letter-spacing: .5px;
+    background-color: #dcdada;
+}
+
+/* ------ Footer end ------ */
+
+
+
+
+
+
+
+/* ------ media query start ------ */
+
+@media (max-width:576px) {}
+
+
+@media (max-width:768px) {
+
+    .icons {
+        display: none;
+    }
+
+    .search-box {
+        display: none;
+    }
+
+    .hamburger-menu {
+        display: flex;
+        z-index: 1;
+    }
+
+    .mobile-menu {
+        height: 100vh;
+        width: 295px;
+        position: fixed;
+        top: 17%;
+        right: -295px;
+        background-color: #f3f3f3;
+        transition: right 0.6s ease-out;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+        box-shadow: -3px 0px 10px grey;
+        z-index: 1;
+        border-top-left-radius: 10px;
+
+    }
+
+    .mobile-menu.show {
+        right: 0;
+    }
+
+    .search-box {
+        display: flex;
+        margin-top: 30px;
+    }
+
+    .icons {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 30px;
+    }
+
+    .icons .items {
+        display: block;
+        font-family: "Lato";
+        letter-spacing: 1px;
+    }
+
+    .menu-items {
+        display: flex;
+    }
+
+    .category-head {
+        font-size: 80%;
+    }
+
+
+}
+
+/* ------ media query end ------ */
